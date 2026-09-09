@@ -1,0 +1,114 @@
+# Voorbeeldexamen webtechnologie
+
+## Header
+
+Alle componenten voor de header zijn reeds aanwezig maar de styling ontbreekt nog alsook het linken werkt nog niet. Zorg
+ervoor dat er gelinkt kan worden naar de home- en contact-pagina. Het winkelmandje hoeft niet te werken. Voeg de nodige
+styling toe in `style.css` om onderstaand resultaat te bekomen.
+
+![Header](./screenshots/header.png)
+
+### HTML
+
+- [ ] Zorg ervoor dat wanneer er op 'CONTACT' wordt geklikt er genavigeerd wordt naar de contact.html pagina.
+- [ ] Zorg ervoor dat wanneer er op het huisje wordt geklikt er genavigeerd wordt naar de index.html pagina.
+- [ ] Zorg ervoor dat het linken werkt op beide pagina's.
+
+### Styling
+
+- [ ] Zorg ervoor dat alle `li` elementen op een rij komen te staan.
+- [ ] Plaats de `li` elementen rechts in de 'parent' container.
+- [ ] Centreer alle `li` elementen verticaal in de 'parent' container.
+- [ ] Zorg ervoor dat alle `li` elementen `30px` van elkaar verwijderd zijn.
+- [ ] Positioneer het huisje met behulp van class `nav__item-home` links in de 'parent' container.
+
+---
+
+## Sandwich samenstellen 
+
+De gebruiker van de website moet een keuze van broodje, saus en beleg maken alvorens hij zijn bestelling kan plaatsen.
+Voer de volgende logica uit in `index.js`.
+
+![Order](./screenshots/broodje-samenstellen.png)
+
+### 1. Styling
+
+- [ ] Zorg ervoor dat elke `<button>` met `class="order__card"` een gestreepte, grijze border heeft met een radius van
+  `25px`.
+- [ ] Maak een class genaamd `.active` aan in je `style.css` file.
+- [ ] Voorzie `.active` van de nodige stijlregels om te tonen dat een vakje geselecteerd is.
+  Gebruik hiervoor `--color-yelow-primary` als kleur voor de border en `--color-yelow-primary-10` als
+  achtergrondkleur.
+
+![selected](./screenshots/kies-je-broodje.png)
+
+### 2. JavaScript
+
+- [ ] Selecteer alle buttons met behulp van `.card__broodje`, `.card__saus` en `.card__beleg`, en sla deze op in
+  variabelen.
+- [ ] Voeg een event listener toe op alle geselecteerde buttons. De event listener luistert naar een 'click' event.
+- [ ] Zorg ervoor dat wanneer er op een button geklikt wordt, deze de `.active` class krijgt.  
+  Verwijder de `.active` class bij de andere buttons die zich in dezelfde rij bevinden, zodat er telkens maar één
+  button actief kan zijn.  
+  Wanneer de gebruiker nogmaals op een actieve button klikt wordt `.active` opnieuw verwijderd.
+
+> Hint: klik je soms op een `<img>` of `<p>` i.p.v. de `<button>`, gebruik dan de volgende code:
+>
+>```js
+>function getButton(clickedElement) {
+>    const button = clickedElement.target.closest('.card__broodje');
+>}
+>```
+
+- [ ] Zorg ervoor dat wanneer er op een button geklikt wordt, de bijhorende tekst wordt weggeschreven in een variabele.
+  Deze tekst kan je ophalen via `<span class="card__text">`.
+
+---
+
+## Sandwich bestellen
+
+In `<section class="cooking">` zie je twee containers:
+
+- `.cooking__message-waiting` (zichtbaar bij start)
+- `.cooking__message-done` (zichtbaar na bestellen)
+
+![Interactie bestel](./screenshots/interactie-bestel-default.png)
+
+*Nog geen bestelling geplaatst.*
+
+![Interactie bestel](./screenshots/interactie-bestel.png)
+
+*Bestelling geplaatst.*
+
+### Selecties
+
+- [ ] Selecteer de bestel button → variabele `bestelBtn`.
+- [ ] Selecteer de containers `.cooking__message-waiting` en `.cooking__message-done`.
+- [ ] Selecteer alle `<span>` elementen binnen `.cooking__message-done`.  
+  Het `<span>` element met class `cooking__span-timer` sla je op als `spanTimer`.
+
+### Indien broodje, saus of beleg **niet** gekozen is
+
+- [ ] Toon een alert: "Maak eerst een keuze van broodje, saus en beleg!".
+- [ ] Zet `.cooking__message-done` op `none` en `.cooking__message-waiting` op `flex`.
+
+### Indien de bestelling wél correct is
+
+- [ ] Vul de tekst in van de geselecteerde `<span>` elementen.
+- [ ] Gebruik `randomNumber()` om een random `timerValue` te verkrijgen tussen 10 en 30.
+- [ ] Zet `.cooking__message-done` op `flex` en `.cooking__message-waiting` op `none`.
+
+---
+
+## Contactformulier – API
+
+Wanneer het formulier op de contact pagina wordt ingevuld wordt er een modal window getoond.  
+In deze modal staat een bedanktbericht dat opgehaald wordt via onderstaande API:
+
+```https://raw.githubusercontent.com/JPLectorAP/thank-you-message-api/refs/heads/main/message.json```
+
+![Modal window Form](./screenshots/interactie-form.png)
+
+- [ ] Maak een GET request naar de API.
+- [ ] Parse de response naar een JavaScript Object.
+- [ ] Vul de waarde (Quote) van de response in de variabele `modalFact`.

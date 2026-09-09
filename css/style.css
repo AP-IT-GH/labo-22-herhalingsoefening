@@ -1,0 +1,476 @@
+:root {
+    --color-red-primary: #F38C7D;
+    --color-red-secondary: #DB5F4D;
+    --color-red-tertiary: #E64537;
+    --color-brown-primary: #521514;
+    --color-yelow-primary: #FFDB9E;
+    --color-yelow-primary-10: rgba(255, 219, 158, .1);
+    --color-yelow-secondary: #F9BF2E;
+    --color-blue-primary: #B2D7CF;
+    --color-blue-secondary: #64b2ad;
+    --color-background: #FDEACA;
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+
+    --font-playful: "Lilita One", serif;
+    --font-default: "Lato", serif;
+}
+
+html {
+    width: 100vw;
+    min-width: 360px;
+    font-size: 62.5%;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-background);
+    font-family: var(--font-default);
+    font-size: 2.4rem;
+    letter-spacing: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1, h3 {
+    font-family: var(--font-playful);
+    color: var(--color-brown-primary);
+}
+
+h1 {
+    font-size: 7rem;
+}
+
+/* ------------------- */
+/* ----- Header ------ */
+/* ------------------- */
+header {
+    width: 100%;
+    max-width: 1200px;
+    padding: 4rem;
+}
+header > nav ul {
+    /* Vul aan - styling header */
+
+    color: var(--color-brown-primary);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.nav__item:hover, .nav__item-active {
+    color: var(--color-red-secondary);
+    stroke: var(--color-red-secondary);
+}
+
+.nav__item-home {
+    /* positioneer huisje links */
+    
+}
+
+.icon:hover {
+    stroke: var(--color-red-secondary);
+}
+
+.icon__basket {
+    cursor: pointer;
+}
+
+
+
+/* ------------------- */
+/* ------ Main ------- */
+/* ------------------- */
+#home {
+    padding: 4rem;
+    max-width: 1200px;
+}
+.home__welcome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.welcome__text {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     gap: 3rem;
+     width: 100%;
+     max-width: 68rem;
+     text-align: center;
+}
+
+.welcome__subtitle {
+    font-size: 3.2rem;
+    color: var(--color-brown-primary);
+}
+
+.welcome__btn {
+    border-radius: 25px;
+    background-color: var(--color-red-primary);
+    padding: 1.2rem 3.6rem;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color ease-in 0.2s; 
+}
+.welcome__btn:hover {
+    background-color: var(--color-red-secondary);
+    color: var(--color-white);
+}
+
+.welcome__img {
+    max-width: 74.2rem;
+    width: 100%;
+    margin: 3rem 0;
+}
+
+.home__steps {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.4rem;
+}
+.card {
+    width: 21.5rem;
+    height: 21.5rem;
+    background-color: var(--color-yelow-secondary);
+    border-radius: 25px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.5rem;
+    transition: transform 0.5s ease;
+}
+.card:nth-child(odd) {
+    transform: translateX(-2rem);
+}
+.card:nth-child(even) {
+    transform: translateX(2rem);
+}
+
+.card__img {
+    height: 3.8rem;
+}
+
+.card__title {
+    font-weight: 700;
+}
+
+.card__text {
+    font-size: 1.6rem;
+}
+
+
+/* Section -- Orders */
+#order {
+    width: 100%;
+    background-color: var(--color-white);
+    padding: 4rem 0 8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+}
+
+.order__section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.section__title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.2rem;
+}
+
+.order__cards {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2.4rem;
+}
+
+.order__card {
+    width: 21.5rem;
+    height: 21.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    cursor: pointer;
+    /* Voeg border toe */
+    
+}
+
+/* Voorzie styling voor CSS selector .active */
+
+
+
+.order__card .card__img {
+    width: 13rem;
+    height: 13rem;
+    border-radius: 50%;
+}
+.order__card .card__text {
+    font-size: 2.4rem;
+}
+
+.order__btn {
+    border-radius: 25px;
+    background-color: var(--color-yelow-secondary);
+    padding: 1.2rem 3.6rem;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color ease-in 0.2s;
+}
+.order__btn:hover {
+    background-color: var(--color-yelow-primary);
+}
+
+
+
+/* Section -- Cooking */
+#cooking {
+    max-width: 1200px;
+    color: var(--color-brown-primary);
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.cooking__message {
+    max-width: 50rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 3.2rem;
+    line-height: 35px;
+}
+
+.cooking__message-done {
+    display: none;
+}
+
+.cooking__title {
+    font-size: 4rem;
+}
+
+.cooking__text span {
+    color: var(--color-red-tertiary);
+    text-transform: uppercase;
+}
+.cooking__img {
+    width: 100%;
+    max-width: 40rem;
+}
+
+
+/* ------------------- */
+/* ----- Footer ------ */
+/* ------------------- */
+footer {
+    color: var(--color-brown-primary);
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.6rem;
+}
+
+
+
+/* ------------------- */
+/* ----- Contact ----- */
+/* ------------------- */
+
+#contact {
+    max-width: 1200px;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact__title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    max-width: 70rem;
+    padding: 2.4rem;
+    border: 1px solid var(--color-black);
+    border-radius: 8px;
+}
+  
+.contact__form label {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: .5rem;
+    color: var(--color-black);
+}
+  
+.contact__form input,
+.contact__form textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #D1D1D1;
+    border-radius: 8px;
+    font-size: 1.4rem;
+    color: #797979;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+  
+.contact__form input:focus,
+.contact__form textarea:focus {
+    border-color: var(--color-blue-primary);
+}
+  
+.contact__form button {
+    background-color: var(--color-blue-primary);
+    color: var(--color-white);
+    font-size: 1.6rem;
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+  
+.contact__form button:hover {
+    background-color: var(--color-blue-secondary);
+}
+
+.contact__img {
+    max-width: 52.5rem;
+    width: 100%;
+    margin: 3rem 0;
+}
+
+.contact__modal {
+    display: none;
+    padding: 6rem;
+    background-color: var(--color-yelow-secondary);
+    border-radius: 25px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: display .3s ease-in;
+}
+
+.modal__title {
+    margin-bottom: 3rem;
+}
+
+
+
+
+
+
+
+
+
+/* MEDIA QUERIES */
+@media only screen and (min-width: 720px) {
+    .home__steps {
+        flex-direction: row;
+        justify-content: center;
+        position: relative;
+        top: 15rem;
+        margin-top: -15rem;
+    }
+    .card {
+        transition: none;
+    }
+    .card:nth-child(odd) {
+        transform: translateX(0rem);
+    }
+    .card:nth-child(even) {
+        transform: translateX(0rem);
+    }
+
+    #order {
+        padding: 20rem 4rem 8rem;
+        gap: 6rem;
+    }
+    .order__cards {
+        flex-direction: row;
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+    h1 {
+        font-size: 8rem;
+    }
+
+    .home__welcome {
+        flex-direction: row;
+    }
+    .welcome__text {
+        text-align: left;
+        width: 40%;
+        align-items: flex-start;
+    }
+    .welcome__img {
+        width: 60%;
+        margin: 0;
+    }
+    .home__steps {
+        margin-top: -8rem;
+        justify-content: flex-start;
+    }
+
+    #cooking {
+        flex-direction: row;
+    }
+
+    #contact {
+        flex-direction: row;
+        gap: 6rem;
+    }
+    .contact__message {
+        width: 50%;
+    }
+    .contact__img {
+        width: 50%;
+    }
+    .contact__title {
+        text-align: left;
+    }
+}
+
+@media only screen and (min-width:1200px) {
+    h1 {
+        font-size: 9.6rem;
+    }
+
+    .welcome__text {
+        width: 50%;
+    }
+    .welcome__img {
+        width: 50%;
+    }
+
+}
