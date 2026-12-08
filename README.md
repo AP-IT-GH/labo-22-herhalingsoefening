@@ -4,6 +4,40 @@ Zo hoort de afgewerkte site te werken:
 
 ![Demo van de werkende site](./screenshots/demo.gif)
 
+## Waarover gaat deze oefening?
+
+De Sandwich Club is de website van een broodjeszaak. Een bezoeker stelt er zijn eigen broodje samen: hij kiest een
+broodje, een saus en een beleg, plaatst zijn bestelling en ziet hoelang het duurt voor ze klaar is. Op de
+contactpagina kan hij een bericht achterlaten en krijgt hij een bedankje te zien.
+
+De site bestaat uit twee pagina's:
+
+- `index.html`: de landingspagina, het broodje samenstellen en de bestelling plaatsen
+- `contact.html`: het contactformulier met een modal window als bevestiging
+
+Dit is een voorbeeldexamen. Je gebruikt er in één opdracht zowat alles wat je dit semester gezien hebt: HTML-structuur,
+CSS-opmaak met flexbox en custom properties, DOM-manipulatie, event listeners en een fetch naar een API.
+
+## Wat krijg je al?
+
+De startcode is niet leeg:
+
+- de volledige HTML van beide pagina's, met alle classes die je nodig hebt
+- alle afbeeldingen in `assets/images/`
+- het grootste deel van de opmaak in `css/style.css`, inclusief de kleuren als custom properties
+- `js/index.js` en `js/contact.js` met comments die aangeven wat je waar schrijft
+
+Jij vult aan wat ontbreekt: een stuk styling en alle JavaScript.
+
+## Aan de slag
+
+1. Maak via **Use this template** je eigen repository en clone ze lokaal.
+2. Open de map in je editor en start Live Server op `index.html`.
+3. Werk de onderdelen hieronder één voor één af en vink de taken af terwijl je vordert.
+4. Vergelijk je resultaat met de screenshots bij elk onderdeel en met de demo bovenaan.
+
+---
+
 ## Header
 
 Alle componenten voor de header zijn reeds aanwezig maar de styling ontbreekt nog alsook het linken werkt nog niet. Zorg
