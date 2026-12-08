@@ -4,6 +4,8 @@ Zo hoort de afgewerkte site te werken:
 
 ![Demo van de werkende site](./screenshots/demo.gif)
 
+*De wachttijd is in deze demo ingekort. In je eigen versie telt de timer af van een willekeurig getal tussen 10 en 30.*
+
 ## Waarover gaat deze oefening?
 
 De Sandwich Club is de website van een broodjeszaak. Een bezoeker stelt er zijn eigen broodje samen: hij kiest een
