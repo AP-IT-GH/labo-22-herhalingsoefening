@@ -1,5 +1,9 @@
 # Voorbeeldexamen webtechnologie
 
+Zo hoort de afgewerkte site te werken:
+
+![Demo van de werkende site](./screenshots/demo.gif)
+
 ## Header
 
 Alle componenten voor de header zijn reeds aanwezig maar de styling ontbreekt nog alsook het linken werkt nog niet. Zorg
