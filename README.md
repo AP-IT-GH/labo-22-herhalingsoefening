@@ -22,7 +22,7 @@ CSS-opmaak met flexbox en custom properties, DOM-manipulatie, event listeners en
 
 De startcode is niet leeg:
 
-- de volledige HTML van beide pagina's, met alle classes die je nodig hebt
+- de volledige HTML van beide pagina's, met alle classes en data-attributen die je nodig hebt
 - alle afbeeldingen in `assets/images/`
 - het grootste deel van de opmaak in `css/style.css`, inclusief de kleuren als custom properties
 - `js/index.js` en `js/contact.js` met comments die aangeven wat je waar schrijft
@@ -98,8 +98,15 @@ Voer de volgende logica uit in `index.js`.
 >}
 >```
 
-- [ ] Zorg ervoor dat wanneer er op een button geklikt wordt, de bijhorende tekst wordt weggeschreven in een variabele.
-  Deze tekst kan je ophalen via `<span class="card__text">`.
+- [ ] Zorg ervoor dat wanneer er op een button geklikt wordt, de bijhorende waarde wordt weggeschreven in een variabele.
+  Elke button draagt die waarde in het data-attribuut `data-value`, dat je uitleest met `dataset`:
+
+```js
+const value = button.dataset.value;
+```
+
+> Haal de waarde dus niet uit de zichtbare tekst van `<span class="card__text">`. Meer uitleg vind je bij
+> [Data-attributen](https://webtechnologie.programmeren-ap.be/javascript/events/data-attributen).
 
 ---
 

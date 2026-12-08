@@ -15,7 +15,8 @@
     // Verander de '.active' class
 
 
-    // Slaag de geselecteerde waarde op in de juiste variabele
+    // Slaag de geselecteerde waarde op in de juiste variabele.
+    // De waarde staat in het data-attribuut 'data-value' van de button.
 
 
 
