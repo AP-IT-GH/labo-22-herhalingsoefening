@@ -1,4 +1,4 @@
-# Voorbeeldexamen webtechnologie
+# Herhalingsoefening webtechnologie
 
 Zo hoort de afgewerkte site te werken:
 
@@ -17,7 +17,7 @@ De site bestaat uit twee pagina's:
 - `index.html`: de landingspagina, het broodje samenstellen en de bestelling plaatsen
 - `contact.html`: het contactformulier met een modal window als bevestiging
 
-Dit is een voorbeeldexamen. Je gebruikt er in één opdracht zowat alles wat je dit semester gezien hebt: HTML-structuur,
+Dit is een herhalingsoefening. Je gebruikt er in één opdracht zowat alles wat je dit semester gezien hebt: HTML-structuur,
 CSS-opmaak met flexbox en custom properties, DOM-manipulatie, event listeners en een fetch naar een API.
 
 ## Wat krijg je al?
