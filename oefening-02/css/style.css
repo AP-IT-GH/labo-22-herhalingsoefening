@@ -1,0 +1,81 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 2rem;
+}
+
+.controls {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.controls button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.table {
+    display: flex;
+    gap: 4rem;
+}
+
+.deck-area,
+.stack-area {
+    flex: 1;
+}
+
+.deck,
+.stack {
+    position: relative;
+    min-height: 300px;
+}
+
+.card,
+.card-back {
+    position: absolute;
+    width: 90px;
+    height: 130px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card {
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0.4rem 0.6rem;
+    box-sizing: border-box;
+}
+
+.card--red {
+    color: #c0392b;
+}
+
+.card--black {
+    color: #111;
+}
+
+.card-back {
+    background: repeating-linear-gradient(45deg, #2c5faa, #2c5faa 6px, #244d8a 6px, #244d8a 12px);
+    border-color: #1b3a68;
+}
+
+.empty-message {
+    color: #777;
+    font-style: italic;
+}
